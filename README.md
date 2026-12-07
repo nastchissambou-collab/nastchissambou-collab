@@ -23,9 +23,9 @@ My professional goal is to specialize in **Operational Technology (OT) and Indus
 
 **Infrastructure:** Docker, Docker Compose, Apache, VirtualBox, Hyper-V
 
-**Programming:** Java, Python, PHP, Spring Boot, Django, Angular
+**Programming:** C, Java, Python, PHP, Django, 
 
-**Databases:** MySQL, PostgreSQL
+**Databases:** MySQL
 
 **Tools:** Git, GitHub, Wireshark, SSH
 
